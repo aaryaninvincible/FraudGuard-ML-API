@@ -1,0 +1,171 @@
+{
+  "model_name": "FraudGuard Calibrated Gradient Booster",
+  "model_version": "1.0.0",
+  "framework": "scikit-learn",
+  "training_timestamp": "2026-10-06T20:25:12.629911+00:00",
+  "input_features": [
+    "transaction_amount",
+    "transaction_hour",
+    "distance_from_home_km",
+    "distance_from_last_tx_km",
+    "time_since_last_tx_min",
+    "device_trust_score",
+    "foreign_transaction",
+    "high_risk_merchant",
+    "is_online_order",
+    "prev_chargeback_count",
+    "spending_velocity_zscore",
+    "card_present",
+    "travel_speed_kmh",
+    "amount_velocity_ratio",
+    "device_risk_penalty",
+    "is_night_transaction"
+  ],
+  "n_train_samples": 48000,
+  "n_test_samples": 12000,
+  "metrics": {
+    "roc_auc": 1.0,
+    "pr_auc": 1.0,
+    "f1_score": 0.9994,
+    "precision": 0.9987,
+    "recall": 1.0
+  },
+  "decision_thresholds": {
+    "low_risk_max": 0.2,
+    "medium_risk_max": 0.5,
+    "high_risk_max": 0.8,
+    "critical_risk_min": 0.8
+  },
+  "feature_importances": {
+    "transaction_amount": 8.881784197001253e-17,
+    "transaction_hour": 4.4408920985006264e-17,
+    "distance_from_home_km": 5.120327700969262e-06,
+    "distance_from_last_tx_km": 4.4408920985006264e-17,
+    "time_since_last_tx_min": 5.598224953062836e-05,
+    "device_trust_score": 2.2204460492503132e-17,
+    "foreign_transaction": 0.0,
+    "high_risk_merchant": 0.0,
+    "is_online_order": 0.0,
+    "prev_chargeback_count": 0.0,
+    "spending_velocity_zscore": 1.0240655401450027e-06,
+    "card_present": 0.0,
+    "travel_speed_kmh": 3.4135518006239705e-06,
+    "amount_velocity_ratio": 2.2204460492503132e-17,
+    "device_risk_penalty": 3.242874210618307e-05,
+    "is_night_transaction": 0.0
+  },
+  "feature_baselines": {
+    "transaction_amount": {
+      "mean": 227.26735948888825,
+      "std": 951.5840474352124,
+      "min": 0.5048331539299903,
+      "max": 9499.535060648755,
+      "median": 48.19193882757267
+    },
+    "transaction_hour": {
+      "mean": 12.00625,
+      "std": 5.025446456353169,
+      "min": 0.0,
+      "max": 23.0,
+      "median": 12.0
+    },
+    "distance_from_home_km": {
+      "mean": 80.84644376615795,
+      "std": 397.16228643190436,
+      "min": 7.886423037219153e-05,
+      "max": 4491.967345634614,
+      "median": 9.182433784323056
+    },
+    "distance_from_last_tx_km": {
+      "mean": 53.900545303767316,
+      "std": 278.80939716871944,
+      "min": 3.822896464589256e-05,
+      "max": 3043.402529443287,
+      "median": 6.049893872643695
+    },
+    "time_since_last_tx_min": {
+      "mean": 684.531982330644,
+      "std": 722.6591009213791,
+      "min": 0.1022005942780912,
+      "max": 6890.880406849151,
+      "median": 458.3211120379433
+    },
+    "device_trust_score": {
+      "mean": 0.8154879521603344,
+      "std": 0.19009809982549133,
+      "min": 0.00013899056852430082,
+      "max": 0.9999513051908949,
+      "median": 0.8708637402141344
+    },
+    "foreign_transaction": {
+      "mean": 0.06958333333333333,
+      "std": 0.25444614727842907,
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "high_risk_merchant": {
+      "mean": 0.04716666666666667,
+      "std": 0.21199742576939126,
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "is_online_order": {
+      "mean": 0.4771666666666667,
+      "std": 0.4994835697686857,
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "prev_chargeback_count": {
+      "mean": 0.06552083333333333,
+      "std": 0.33394886400640156,
+      "min": 0.0,
+      "max": 4.0,
+      "median": 0.0
+    },
+    "spending_velocity_zscore": {
+      "mean": 0.18028333636444738,
+      "std": 1.0768377976775827,
+      "min": -3.351387414881885,
+      "max": 6.967874794192395,
+      "median": 0.07175738312640684
+    },
+    "card_present": {
+      "mean": 0.5228333333333334,
+      "std": 0.4994835697686857,
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0
+    },
+    "travel_speed_kmh": {
+      "mean": 241.88882878412358,
+      "std": 2171.396563107821,
+      "min": 4.0456519118676605e-06,
+      "max": 83321.95144690067,
+      "median": 0.7520500387925472
+    },
+    "amount_velocity_ratio": {
+      "mean": 5.3597211979378345,
+      "std": 36.81329776778205,
+      "min": 0.0002847149908755932,
+      "max": 1419.9568308918736,
+      "median": 0.10526832846377182
+    },
+    "device_risk_penalty": {
+      "mean": 0.21943073048911416,
+      "std": 0.3131356680691485,
+      "min": 4.869480910507651e-05,
+      "max": 1.9997220188629514,
+      "median": 0.13149777337108826
+    },
+    "is_night_transaction": {
+      "mean": 0.08804166666666667,
+      "std": 0.283358437932019,
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    }
+  }
+}

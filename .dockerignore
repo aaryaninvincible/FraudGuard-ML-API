@@ -1,0 +1,14 @@
+.git
+.github
+.pytest_cache
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.venv
+env/
+venv/
+tests/
+notebooks/*.ipynb
+*.log
+.DS_Store
