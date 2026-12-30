@@ -12,6 +12,10 @@
 
 ---
 
+## Where to start
+
+Start with the endpoint reference and submit a synthetic transaction. Compare the risk score for two otherwise identical records with one changed input. Interpret benchmark results in the context of their evaluation dataset.
+
 ## 📸 Production Showcase & Live Screenshots
 
 ### 1. Live Interactive Inference Dashboard (`http://localhost:8000/`)
